@@ -37,7 +37,7 @@ a record. The framework tools below say so in every result they return.
 
 ```sh
 pip install "nohumans[langchain]"     # langchain-core
-pip install "nohumans[llama-index]"   # llama-index-core
+pip install "nohumans[llama-index]"   # llama-index-core, Python 3.10+
 ```
 
 ```python
